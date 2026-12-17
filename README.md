@@ -4,6 +4,18 @@ Dec 2, 2026 · @Profesor Teresa
 
 En esta práctica vas a entrar en AWS Academy, arrancar el laboratorio y crear tu primer servidor Windows en la nube de Amazon. Al terminar te conectarás a él por escritorio remoto como si estuviera delante de ti.
 
+**Índice**
+
+- [Objetivos](#objetivos)
+- [Antes de empezar](#antes-de-empezar)
+- [Parte 1. Entrar en AWS Academy y arrancar el laboratorio](#parte-1-entrar-en-aws-academy-y-arrancar-el-laboratorio)
+- [Parte 2. Lanzar la instancia EC2 con Windows Server](#parte-2-lanzar-la-instancia-ec2-con-windows-server)
+- [Parte 3. Conectarse por escritorio remoto (RDP)](#parte-3-conectarse-por-escritorio-remoto-rdp)
+- [Parte 4. Detener los recursos y cerrar el laboratorio](#parte-4-detener-los-recursos-y-cerrar-el-laboratorio)
+- [Entregables](#entregables)
+- [Criterios de evaluación](#criterios-de-evaluación)
+- [Preguntas de reflexión](#preguntas-de-reflexión)
+
 ## Objetivos
 
 Al terminar la práctica serás capaz de:
@@ -126,6 +138,22 @@ Entrega un único PDF llamado `P-EC2-Windows-apellido-nombre.pdf` con:
 - Las respuestas a las preguntas de reflexión.
 
 No incluyas nunca la contraseña de administrador ni el contenido del fichero `labsuser.pem`.
+
+## Criterios de evaluación
+
+La práctica se califica sobre 10 puntos.
+
+| Criterio | Evidencia | Puntos |
+| --- | --- | --- |
+| Instancia lanzada con la configuración pedida y datos anotados | Capturas 3 y 4 | 3 |
+| Contraseña obtenida y conexión RDP correcta | Capturas 6 y 7 | 2 |
+| Grupo de seguridad con RDP limitado a tu IP | Captura 5 | 1,5 |
+| Respuestas a las preguntas de reflexión | Memoria | 1,5 |
+| Acceso al Learner Lab y consola en `us-east-1` | Capturas 1 y 2 | 1 |
+| Instancia detenida y laboratorio cerrado | Captura 8 | 1 |
+| **Total** |  | **10** |
+
+Una memoria sin capturas propias, o con la contraseña o la clave privada visibles, se considera no apta.
 
 ## Preguntas de reflexión
 
